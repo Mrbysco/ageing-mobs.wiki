@@ -1,3 +1,3 @@
-* [[Home|Ageing-Mobs-Wiki]]
+* [[Home|Home]]
 * [[Config|Config]]
 * [[CraftTweaker|CraftTweaker]]
