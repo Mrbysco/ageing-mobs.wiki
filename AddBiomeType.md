@@ -37,7 +37,7 @@ A list of Biomes Types that can be used:
 ```"river"```
 ```"jungle"```
 
-You can use the String Array version if you want to specify multiple biome types.
+You can use the Array version if you want to specify multiple biome types.
 
 **addBiomeTypeAgeing(**```String uniqueName, IEntityDefinition originalEntity, String originalNBTTags, IEntityDefinition agedEntity, String agedNBTTags, String biomeType, int AgeingTime```**);**
 
