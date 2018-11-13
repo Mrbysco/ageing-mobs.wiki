@@ -41,7 +41,7 @@ A list of Biomes Types that can be used:
 
 **addBiomeTypeAgeing(**```String uniqueName, String originalEntity, String originalNBTTags, String agedEntity, String agedNBTTags, int minTime, String biomeType, int AgeingTime```**);**
 
-Since version 1.1 you are now able to use an array to specify multiple biome types
+Since version 1.1 you are now able to use a String array to specify multiple biome types
 
 ## Array versions
 
