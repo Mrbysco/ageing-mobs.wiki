@@ -9,6 +9,8 @@ You can use the integer Array version if you want to specify multiple dimensions
 
 **addDimensionAgeing(**```String uniqueName, String originalEntity, String originalNBTTags, String agedEntity, String agedNBTTags, int minTime, int dimension, int AgeingTime```**);**You can use the integer Array version if you want to specify multiple dimensions.
 
+## Array versions
+
 **addDimensionAgeing(**```String uniqueName, IEntityDefinition originalEntity, String originalNBTTags, IEntityDefinition agedEntity, String agedNBTTags, int[] dimensionArray, int AgeingTime```**);**
 
 **addDimensionAgeing(**```String uniqueName, String originalEntity, String originalNBTTags, String agedEntity, String agedNBTTags, int minTime, int[] dimensionArray, int AgeingTime```**);**
