@@ -6,7 +6,7 @@ If for instance you want a mob to age if it's in a Mushroom island biome you'd u
 
 A list of Biomes can be generated through CraftTweaker's own ```/ct biomes``` command.
 
-You can use the String Array version if you want to specify multiple biomes.
+You can use the Array version if you want to specify multiple biomes.
 
 **addBiomeAgeing(**```String uniqueName, IEntityDefinition originalEntity, String originalNBTTags, IEntityDefinition agedEntity, String agedNBTTags, String biome, int AgeingTime```**);**
 
