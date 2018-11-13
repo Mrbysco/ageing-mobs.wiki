@@ -8,7 +8,9 @@
       <li>[[Block Based|AddBlock]]</li>
       <li>[[Boss Based|AddBoss]]</li>
       <li>[[Dimension Based|AddDimension]]</li>
+      <li>[[Height Based|AddHeight]]</li>
       <li>[[Light Level Based|AddLightLevel]]</li>
+      <li>[[Liquid Based|AddLiquid]]</li>
       <li>[[Magic Based|AddMagic]]</li>
       <li>[[Moon Based|AddMoon]]</li>
       <li>[[Regular|AddRegular]]</li>
