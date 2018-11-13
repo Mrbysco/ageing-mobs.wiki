@@ -12,6 +12,8 @@ You can use the String Array version if you want to specify multiple moon phases
 
 **addMoonPhaseAgeing(**```String uniqueName, String originalEntity, String originalNBTTags, String agedEntity, String agedNBTTags, String moonPhase, int AgeingTime```**);**
 
+## Array versions
+
 **addMoonPhaseAgeing(**```String uniqueName, IEntityDefinition originalEntity, String originalNBTTags, IEntityDefinition agedEntity, String agedNBTTags, String[] moonPhase, int AgeingTime```**);**
 
 **addMoonPhaseAgeing(**```String uniqueName, String originalEntity, String originalNBTTags, String agedEntity, String agedNBTTags, String[] moonPhase, int AgeingTime```**);**
