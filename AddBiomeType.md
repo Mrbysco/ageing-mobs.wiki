@@ -48,3 +48,19 @@ Since version 1.1 you are now able to use a String array to specify multiple bio
 **addBiomeTypeAgeing(**```String uniqueName, IEntityDefinition originalEntity, String originalNBTTags, IEntityDefinition agedEntity, String agedNBTTags, String[] biomeTypeArray, int AgeingTime```**);**
 
 **addBiomeTypeAgeing(**```String uniqueName, String originalEntity, String originalNBTTags, String agedEntity, String agedNBTTags, int minTime, String[] biomeTypeArray, int AgeingTime```**);**
+
+## Game Stages versions
+
+Since 1.1 there is now support for requiring a stage from Gamestages using one of the following methods:
+
+The String gamestage refers to the name of the stage you want it to require.
+
+**addStagedBiomeTypeAgeing(**```String uniqueName, String gamestage, IEntityDefinition originalEntity, String originalNBTTags, IEntityDefinition agedEntity, String agedNBTTags, String biomeType, int AgeingTime```**);**
+
+**addStagedBiomeTypeAgeing(**```String uniqueName, String gamestage, String originalEntity, String originalNBTTags, String agedEntity, String agedNBTTags, int minTime, String biomeType, int AgeingTime```**);**
+
+## Game Stages Array versions
+
+**addStagedBiomeTypeAgeing(**```String uniqueName, String gamestage, IEntityDefinition originalEntity, String originalNBTTags, IEntityDefinition agedEntity, String agedNBTTags, String[] biomeTypeArray, int AgeingTime```**);**
+
+**addStagedBiomeTypeAgeing(**```String uniqueName, String gamestage, String originalEntity, String originalNBTTags, String agedEntity, String agedNBTTags, int minTime, String[] biomeTypeArray, int AgeingTime```**);**
