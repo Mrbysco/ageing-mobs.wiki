@@ -13,3 +13,13 @@ If you want it reverse if back in light use ```true``` else use ```false```.
 addLightLevelAgeing(```String uniqueName, IEntityDefinition originalEntity, String originalNBTTags, IEntityDefinition agedEntity, String agedNBTTags, int minLevel, int maxLevel, boolean alone, boolean reversable, int AgeingTime```);
 
 addLightLevelAgeing(```String uniqueName, String originalEntity, String originalNBTTags, String agedEntity, String agedNBTTags, int minTime, int minLevel, int maxLevel, boolean alone, boolean reversable, int AgeingTime```);
+
+## Game Stages versions
+
+Since 1.1 there is now support for requiring a stage from Gamestages using one of the following methods:
+
+The String gamestage refers to the name of the stage you want it to require.
+
+addStagedLightLevelAgeing(```String uniqueName, String gamestage, IEntityDefinition originalEntity, String originalNBTTags, IEntityDefinition agedEntity, String agedNBTTags, int minLevel, int maxLevel, boolean alone, boolean reversable, int AgeingTime```);
+
+addStagedLightLevelAgeing(```String uniqueName, String gamestage, String originalEntity, String originalNBTTags, String agedEntity, String agedNBTTags, int minTime, int minLevel, int maxLevel, boolean alone, boolean reversable, int AgeingTime```);
