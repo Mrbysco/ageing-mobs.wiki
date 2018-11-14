@@ -40,7 +40,8 @@ The String gamestage refers to the name of the stage you want it to require.
 
 **addStagedBiomeAgeing(**```String uniqueName, String gamestage, String originalEntity, String originalNBTTags, String agedEntity, String agedNBTTags, int minTime, IBiome biome, int AgeingTime```**);**
 
-There is also array versions of them.
+## Game Stages Array versions
+
 **addStagedBiomeAgeing(**```String uniqueName, String gamestage, IEntityDefinition originalEntity, String originalNBTTags, IEntityDefinition agedEntity, String agedNBTTags, String[] biomeArray, int AgeingTime```**);**
 
 **addStagedBiomeAgeing(**```String uniqueName, String gamestage, String originalEntity, String originalNBTTags, String agedEntity, String agedNBTTags, int minTime, String[] biomeArray, int AgeingTime```**);**
