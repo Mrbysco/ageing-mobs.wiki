@@ -13,6 +13,7 @@
       <li>[[Liquid Based|AddLiquid]]</li>
       <li>[[Magic Based|AddMagic]]</li>
       <li>[[Moon Based|AddMoon]]</li>
+      <li>[[Nearby Entity Based|AddNearbyEntity]]</li>
       <li>[[Regular|AddRegular]]</li>
       <li>[[Time Based|AddTime]]</li>
       <li>[[Weather Based|AddWeather]]</li>
