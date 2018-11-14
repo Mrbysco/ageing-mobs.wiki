@@ -18,4 +18,5 @@ AgeingTime is the time in seconds that it takes for the originalEntity to age in
 Each different section is now it's own page.
 
 ## Game Stages support
-Since version 1.1 Ageing Mobs now has support for Game Stages. You can find more info about Game Stages on their [https://minecraft.curseforge.com/projects/game-stages](Curseforge Page)
+Since version 1.1 Ageing Mobs now has support for Game Stages. 
+You can find more info about Game Stages on their [https://minecraft.curseforge.com/projects/game-stages](Curseforge Page)
