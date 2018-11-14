@@ -9,3 +9,13 @@ If lets say you only want mobs to age between y level 0 and 60 you would use ```
 addHeightAgeing(```String uniqueName, IEntityDefinition originalEntity, String originalNBTTags, IEntityDefinition agedEntity, String agedNBTTags, int minHeight, int maxHeight, int AgeingTime```);
 
 addHeightAgeing(```String uniqueName, String originalEntity, String originalNBTTags, String agedEntity, String agedNBTTags, int minTime, int minHeight, int maxHeight, int AgeingTime```);
+
+## Game Stages versions
+
+Since 1.1 there is now support for requiring a stage from Gamestages using one of the following methods:
+
+The String gamestage refers to the name of the stage you want it to require.
+
+addStagedHeightAgeing(```String uniqueName, String gamestage, IEntityDefinition originalEntity, String originalNBTTags, IEntityDefinition agedEntity, String agedNBTTags, int minHeight, int maxHeight, int AgeingTime```);
+
+addStagedHeightAgeing(```String uniqueName, String gamestage, String originalEntity, String originalNBTTags, String agedEntity, String agedNBTTags, int minTime, int minHeight, int maxHeight, int AgeingTime```);
