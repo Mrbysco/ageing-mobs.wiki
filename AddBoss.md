@@ -8,3 +8,13 @@ The checkRange specifies the range to check for the boss mob. For instance if yo
 **addBossAgeing(**```String uniqueName, IEntityDefinition originalEntity, String originalNBTTags, IEntityDefinition agedEntity, String agedNBTTags, int maxInArea, int checkRange, int AgeingTime```**);**
 
 **addBossAgeing(**```String uniqueName, String originalEntity, String originalNBTTags, String agedEntity, String agedNBTTags, int maxInArea, int checkRange, int AgeingTime```**);**
+
+## Game Stages versions
+
+Since 1.1 there is now support for requiring a stage from Gamestages using one of the following methods:
+
+The String gamestage refers to the name of the stage you want it to require.
+
+**addStagedBossAgeing(**```String uniqueName, String gamestage, IEntityDefinition originalEntity, String originalNBTTags, IEntityDefinition agedEntity, String agedNBTTags, int maxInArea, int checkRange, int AgeingTime```**);**
+
+**addStagedBossAgeing(**```String uniqueName, String gamestage, String originalEntity, String originalNBTTags, String agedEntity, String agedNBTTags, int maxInArea, int checkRange, int AgeingTime```**);**
