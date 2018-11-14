@@ -31,3 +31,26 @@ You can use the String/ILiquidStack Array versions if you want to specify multip
 
 **addLiquidAgeing(**```String uniqueName, String originalEntity, String originalNBTTags, String agedEntity, String agedNBTTags, int minTime, ILiquidStack liquid[], int AgeingTime```**);**
 
+## Game Stages versions
+
+Since 1.1 there is now support for requiring a stage from Gamestages using one of the following methods:
+
+The String gamestage refers to the name of the stage you want it to require.
+
+**addStagedLiquidAgeing(**```String uniqueName, String gamestage, IEntityDefinition originalEntity, String originalNBTTags, IEntityDefinition agedEntity, String agedNBTTags, String liquid, int AgeingTime```**);**
+
+**addStagedLiquidAgeing(**```String uniqueName, String gamestage, String originalEntity, String originalNBTTags, String agedEntity, String agedNBTTags, int minTime, String liquid, int AgeingTime```**);**
+
+**addStagedLiquidAgeing(**```String uniqueName, String gamestage, IEntityDefinition originalEntity, String originalNBTTags, IEntityDefinition agedEntity, String agedNBTTags, ILiquidStack liquid, int AgeingTime```**);**
+
+**addStagedLiquidAgeing(**```String uniqueName, String gamestage, String originalEntity, String originalNBTTags, String agedEntity, String agedNBTTags, int minTime, ILiquidStack liquid, int AgeingTime```**);**
+
+## Game Stages Array versions
+
+**addStagedLiquidAgeing(**```String uniqueName, String gamestage, IEntityDefinition originalEntity, String originalNBTTags, IEntityDefinition agedEntity, String agedNBTTags, String[] liquid, int AgeingTime```**);**
+
+**addStagedLiquidAgeing(**```String uniqueName, String gamestage, String originalEntity, String originalNBTTags, String agedEntity, String agedNBTTags, int minTime, String liquid[], int AgeingTime```**);**
+
+**addStagedLiquidAgeing(**```String uniqueName, String gamestage, IEntityDefinition originalEntity, String originalNBTTags, IEntityDefinition agedEntity, String agedNBTTags, ILiquidStack liquid[], int AgeingTime```**);**
+
+**addStagedLiquidAgeing(**```String uniqueName, String gamestage, String originalEntity, String originalNBTTags, String agedEntity, String agedNBTTags, int minTime, ILiquidStack liquid[], int AgeingTime```**);**
