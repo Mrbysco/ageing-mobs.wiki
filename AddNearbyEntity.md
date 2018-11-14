@@ -7,6 +7,8 @@ Nearby Entity based ageing has been introduced in version 1.1
 
 **addNearbyEntityAgeing(**```String uniqueName, String originalEntity, String originalNBTTags, String agedEntity, String agedNBTTags, String nearbyEntity, IEntityDefinition nearbyEntityData, int radius, int AgeingTime```**);**
 
+## Game Stages versions
+
 Since 1.1 there is now support for requiring a stage from Gamestages using one of the following methods:
 
 The String gamestage refers to the name of the stage you want it to require.
