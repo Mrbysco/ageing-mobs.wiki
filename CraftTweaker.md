@@ -1,5 +1,5 @@
 ## Import
-```Import mods.ageingmobs;```
+```import mods.ageingmobs;```
 
 ## Basic information
 The String uniqueName should be kept unique. 
