@@ -22,9 +22,9 @@ You can use the String Array version if you want to specify multiple blocks.
 
 **addBlockAgeing(**```String uniqueName, String originalEntity, String originalNBTTags, String agedEntity, String agedNBTTags, int minTime, String[] blockArray, int AgeingTime```**);**
 
-**addBlockNearbyAgeing(**```String uniqueName, IEntityDefinition originalEntity, String originalNBTTags, IEntityDefinition agedEntity, String agedNBTTags, String[] blockArray, int AgeingTime```**);**
+**addBlockNearbyAgeing(**```String uniqueName, IEntityDefinition originalEntity, String originalNBTTags, IEntityDefinition agedEntity, String agedNBTTags, int radius, String[] blockArray, int AgeingTime```**);**
 
-**addBlockNearbyAgeing(**```String uniqueName, String originalEntity, String originalNBTTags, String agedEntity, String agedNBTTags, int minTime, String[] blockArray, int AgeingTime```**);**
+**addBlockNearbyAgeing(**```String uniqueName, String originalEntity, String originalNBTTags, String agedEntity, String agedNBTTags, int radius, String[] blockArray, int AgeingTime```**);**
 
 ## Game Stages versions
 
