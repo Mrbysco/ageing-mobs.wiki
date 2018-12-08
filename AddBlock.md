@@ -14,7 +14,7 @@ You can use the String Array version if you want to specify multiple blocks.
 
 **addBlockNearbyAgeing(**```String uniqueName, IEntityDefinition originalEntity, String originalNBTTags, IEntityDefinition agedEntity, String agedNBTTags, String block, int AgeingTime```**);**
 
-**addBlockNearbyAgeing(**```String uniqueName, String originalEntity, String originalNBTTags, String agedEntity, String agedNBTTags, int minTime, String block, int AgeingTime```**);**
+**addBlockNearbyAgeing(**```String uniqueName, String originalEntity, String originalNBTTags, String agedEntity, String agedNBTTags, String block, int AgeingTime```**);**
 
 ## Array versions
 
