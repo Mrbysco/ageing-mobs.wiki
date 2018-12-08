@@ -19,4 +19,4 @@ Each different section is now it's own page.
 
 ## Game Stages support
 Since version 1.1 Ageing Mobs now has support for Game Stages. 
-You can find more info about Game Stages on their (https://minecraft.curseforge.com/projects/game-stages)[Curseforge Page]
+You can find more info about Game Stages on their (Curseforge Page)[https://minecraft.curseforge.com/projects/game-stages]
