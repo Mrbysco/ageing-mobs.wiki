@@ -18,6 +18,7 @@ For information about constructing an AgeingCriteria Object see the  [AgeingCrit
 ## Registering
 To register the AgeingData object you can should import the ``ChangeAgeing`` package using: <br />
 ``import mods.ageingmobs.ChangeAgeing;`` <br />
+<br />
 An example would be: <br />
 ``ChangeAgeing.addAgeing(LlamaToRavagerAgeing);`` (Which would register the example above) <br />
 <br />
