@@ -20,7 +20,9 @@ To register the AgeingData object you can should import the ``ChangeAgeing`` pac
 ``import mods.ageingmobs.ChangeAgeing;`` <br />
 An example would be: <br />
 ``ChangeAgeing.addAgeing(LlamaToRavagerAgeing);`` (Which would register the example above) <br />
+<br />
 ``ChangeAgeing.replaceAgeing(LlamaToRavagerAgeing);`` (Which would replace the known AgeingData Object with the constructed one in the example below) <br />
+<br />
 ``ChangeAgeing.removeAgeing("LlamaToRavager");`` (Which would remove the AgeingData known by the ID ``LlamaToRavager``  from the example above) <br />
 
 ## Gamestages
