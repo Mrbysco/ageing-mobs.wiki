@@ -20,5 +20,12 @@ To register the AgeingData object you can should import the ``ChangeAgeing`` pac
 ``import mods.ageingmobs.ChangeAgeing;`` <br />
 An example would be: <br />
 ``ChangeAgeing.addAgeing(LlamaToRavagerAgeing);`` (Which would register the example above) <br />
+``ChangeAgeing.replaceAgeing(LlamaToRavagerAgeing);`` (Which would replace the known AgeingData Object with the constructed one in the example below) <br />
+``ChangeAgeing.removeAgeing("LlamaToRavager");`` (Which would remove the AgeingData known by the ID ``LlamaToRavager``  from the example above) <br />
+
+## Gamestages
+To make the AgeingData require the player to have a stage when an entity near them can age you can make it require one with the following function: ``setCriteria(String gamestage)`` <br />
+An example would be the following: <br />
+`LlamaToRavagerAgeing.setCriteria("llama");`
 
 
