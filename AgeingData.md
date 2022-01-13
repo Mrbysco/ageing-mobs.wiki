@@ -10,6 +10,8 @@ To construct an AgeingData Object you need to insert the following parameters (a
 <br />
 An example would be the following: <br />
 `var LlamaToRavagerAgeing = new AgeingData("LlamaToRavager", <entitytype:minecraft:llama>, "", <entitytype:minecraft:ravager>, "", 300);` <br />
+In 1.18.1 constructing AgeingData is done as followed: <br />
+`var LlamaToRavagerAgeing = AgeingData.of("LlamaToRavager", <entitytype:minecraft:llama>, "", <entitytype:minecraft:ravager>, "", 300);` <br />
 
 ## Functions
 To set the criteria(s) of an AgeingData Object you can use ``setCriteria(AgeingCriteria[] criteria)`` <br />
