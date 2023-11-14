@@ -29,8 +29,11 @@ An example would be: <br />
 ``ChangeAgeing.removeAgeing("LlamaToRavager");`` (Which would remove the AgeingData known by the ID ``LlamaToRavager``  from the example above) <br />
 
 ## Gamestages
-To make the AgeingData require the player to have a stage when an entity near them can age you can make it require one with the following function: ``setCriteria(String gamestage)`` <br />
+To make the AgeingData require the player to have a stage when an entity near them can age you can make it require one with the following function: ``setGamestage(String gamestage)`` <br />
 An example would be the following: <br />
-`LlamaToRavagerAgeing.setCriteria("llama");`
+`LlamaToRavagerAgeing.setGamestage("llama");`
 
+
+## Example script
+An example script that makes a llama turn into a Ravager after 30 seconds of being between world time 0 and 10000 [Here](https://gist.github.com/Mrbysco/84bdab3eced51421dc596e525651e83c)
 
