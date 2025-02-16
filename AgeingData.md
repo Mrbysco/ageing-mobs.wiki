@@ -35,5 +35,5 @@ An example would be the following: <br />
 
 
 ## Example script
-An example script that makes a llama turn into a Ravager after 30 seconds of being between world time 0 and 10000 [Here](https://gist.github.com/Mrbysco/84bdab3eced51421dc596e525651e83c)
+An example script that makes a llama turn into a Ravager after 300 seconds of being between world time 0 and 10000 [Here](https://gist.github.com/Mrbysco/84bdab3eced51421dc596e525651e83c)
 
