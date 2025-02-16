@@ -48,6 +48,12 @@ Possible moon phases (in chronological order as they appear in-game) : ```"Full 
 <br/>
 For Time based: ``constructTime(int minTime, int maxTime)``<br />
 <br/>
+**The following 2 exist in 4.1.0 (1.20.1) and 6.1.0 (1.21) and above:**
+
+For Effect based: ``constructEffect(MobEffect effect)``<br />
+<br/>
+For checking if the mob is in a village: ``constructVillage()``<br />
+<br/>
 
 ## Registering
 To register the AgeingData object you can should import the ``ChangeAgeing`` package using: <br />
